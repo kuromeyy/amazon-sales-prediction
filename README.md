@@ -13,9 +13,9 @@ XGBoost generalizes better, with a smaller gap between training and test perform
 
 ## Dataset
 
-Amazon product sales data scraped from Amazon and published on Kaggle (`amazon_products_sales_data_uncleaned.csv`): 32,233 products after cleaning.
-<!-- TODO: tempel link dataset Kaggle di sini -->
-The dataset is not included in this repository. Download it from Kaggle and upload it when running the notebook.
+[Amazon Products Sales Dataset (42K items, 2025)](https://www.kaggle.com/datasets/ikramshah512/amazon-products-sales-dataset-42k-items-2025) by ikramshah512 on Kaggle. This project uses the `amazon_products_sales_data_uncleaned.csv` file, which leaves 32,233 products after dropping rows without sales data.
+
+The dataset is not included in this repository. Download the CSV from Kaggle and upload it when running the notebook.
 
 ## Pipeline
 
